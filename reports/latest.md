@@ -1,6 +1,6 @@
 # JayTown Congo Intelligence Brief
 
-_Generated (UTC): 2026-12-07_2136_
+_Generated (UTC): 2026-12-08_0729_
 
 ## Market Snapshot
 
@@ -11,8 +11,8 @@ _Generated (UTC): 2026-12-07_2136_
 | GLNCY | 12.37 USD | -1.59 |
 | COPX | 63.01 USD | 0.06 |
 | XME | 88.55 USD | -2.9 |
-| HG=F | 5.5775 USD | -0.34 |
-| CDF=X | 2300.0 CDF | 1.8 |
+| HG=F | 5.629 USD | 0.02 |
+| CDF=X | 2258.3301 CDF | 0.0 |
 
 ## News & Sentiment
 
