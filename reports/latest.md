@@ -1,6 +1,6 @@
 # JayTown Congo Intelligence Brief
 
-_Generated (UTC): 2026-12-19_1032_
+_Generated (UTC): 2026-12-19_1544_
 
 ## Market Snapshot
 
