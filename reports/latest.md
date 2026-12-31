@@ -1,18 +1,18 @@
 # JayTown Congo Intelligence Brief
 
-_Generated (UTC): 2026-12-31_0751_
+_Generated (UTC): 2026-12-31_1610_
 
 ## Market Snapshot
 
 | Ticker | Price | Day % |
 |---|---|---|
-| IVN.TO | 5.97 CAD | -2.13 |
-| FM.TO | 26.99 CAD | -1.89 |
-| GLNCY | 12.36 USD | 0.41 |
-| COPX | 58.6 USD | -2.17 |
-| XME | 87.45 USD | -2.65 |
-| HG=F | 6.272 USD | None |
-| CDF=X | 2268.8301 CDF | 0.0 |
+| IVN.TO | 6.365 CAD | 6.62 |
+| FM.TO | 29.14 CAD | 7.97 |
+| GLNCY | 13.15 USD | 6.13 |
+| COPX | 62.8 USD | 6.5 |
+| XME | 88.38 USD | 1.02 |
+| HG=F | 6.093 USD | None |
+| CDF=X | 2270.0 CDF | 0.05 |
 
 ## News & Sentiment
 
